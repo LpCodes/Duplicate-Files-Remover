@@ -1,1 +1,2 @@
-
+# Core dependencies (Standard library only for core functionality)
+# Optional UI styling / enhancements can be added here if needed in future releases.

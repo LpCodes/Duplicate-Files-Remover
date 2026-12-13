@@ -1,23 +1,35 @@
-# Duplicate File Remover
+# 📂 Duplicate File Remover
 
-This Python script removes duplicate files from a given directory. It prompts the user to select a folder and then uses the MD5 hashing algorithm to check if any files have the same hash value. If it finds duplicate files, it deletes all but one of them.
+A sleek, high-performance desktop application for effortlessly scan, identify, and remove duplicate files using size pre-filtering and MD5 hashing.
 
-## Requirements
+---
 
-Python 3.x
-tkinter module
-pathlib module
+## ✨ Features
 
-## Installation
+- ⚡ **Lightning Fast**: Two-step scanning process groups files by size before computing MD5 hashes.
+- 🧵 **Non-Blocking UI**: Background threading keeps the interface completely responsive during deep directory scans.
+- 🛑 **Scan Control**: Instantly cancel an active scan at any time with the **Stop Scan** button.
+- 🎨 **Visual Organization**: Color-coded results clearly distinguish original files from duplicate copies.
+- 🧹 **Flexible Deletion**: Select individual files to delete or perform a one-click bulk cleanup.
+- 📦 **Zero Dependencies**: Relies entirely on Python's standard library.
 
-Clone this repository or download the duplicate_file_remover.py file.
-Install the required modules by running pip install tkinter pathlib in your terminal.
+---
 
-## How to Use
+## 🚀 Requirements
 
-Open your terminal or command prompt and navigate to the directory where you saved duplicate_file_remover.py.
-Run the script by entering python ```tkintergui.py```
+- **Python 3.10+**
+- No external packages or installations required.
 
-A dialog box will appear asking you to select a folder. Choose the folder containing the files you want to remove duplicates from.
-The script will then loop through all files in the folder, calculate their MD5 hash values, and keep track of unique files.
-If it finds duplicate files, it will print a message to the console and delete all but one of the duplicates.
+---
+
+## 💻 Usage
+
+Run the GUI application from your terminal:
+
+```bash
+python app.py
+```
+
+1. Click **📁 Browse...** to select your target directory.
+2. Click **🔍 Scan for Duplicates** to begin analyzing.
+3. Review the results and click **🗑️ Delete Selected** or **🧹 Delete All Duplicates**.
