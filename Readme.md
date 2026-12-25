@@ -28,7 +28,7 @@ A high-performance, open-source desktop application designed to help you reclaim
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/yourusername/Duplicate-Files-Remover.git
+    git clone https://github.com/LpCodes/Duplicate-Files-Remover
     cd Duplicate-Files-Remover
     ```
 
